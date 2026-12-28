@@ -1,0 +1,25 @@
+{
+  "dataset_rows_used": 30212,
+  "unique_users": 500,
+  "features": [
+    "sleep_hours",
+    "mood_score",
+    "steps",
+    "exercise_minutes",
+    "caffeine_mg",
+    "screen_time_hours"
+  ],
+  "model": "RandomForestRegressor",
+  "n_trees": 200,
+  "selected_min_samples_leaf": 20,
+  "group_cv_mae": 0.7978427075346793,
+  "holdout_test_mae": 0.7582340983898453,
+  "holdout_test_mse": 0.909116393271264,
+  "holdout_test_r2": 0.6400136523867149,
+  "dummy_baseline_test_mae": 1.2253841548253894,
+  "dummy_baseline_test_mse": 2.586435329963592,
+  "dummy_baseline_test_r2": -0.024160838659233352,
+  "train_users": 400,
+  "test_users": 100,
+  "note": "Holdout metrics are from unseen users. The deployment model is refitted on all rows after evaluation. Mood-score timing is not verified; if it was recorded after productivity, it may introduce target leakage."
+}

@@ -1,0 +1,7 @@
+Model,CV MAE,Test MAE,Test MSE,Test R2
+Random Forest,0.7978,0.7582,0.9091,0.64
+Polynomial (deg 2) + Ridge,0.8,0.7594,0.9135,0.6383
+Neural Network (Keras),0.8016,0.756,0.9026,0.6426
+k-Nearest Neighbours (k=50),0.8097,0.769,0.928,0.6325
+Decision Tree (depth 7),0.8252,0.7853,0.9806,0.6117
+Linear Regression,0.8491,0.8194,1.0599,0.5803
